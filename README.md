@@ -1,1 +1,0 @@
-# nuclear_power_writ_2_article
